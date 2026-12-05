@@ -562,7 +562,7 @@ window.__ModuleLoader__.load({
         h('div', { style: { fontWeight: 600, fontSize: '16px', marginBottom: '4px' } }, '对讲机'),
         h('div', { style: { color: '#8a93a6', marginBottom: '14px' } }, '按住空格说话、松开即发；这里管理声纹识别。'),
         h('div', { style: { fontWeight: 600, fontSize: '14px', margin: '6px 0 8px' } }, '声纹'),
-        h('div', { style: { color: '#8a93a6', marginBottom: '10px' } }, '可以存多个声纹（不同状态、不同人）；说话时比对，标“本人”的才算亮亮。'),
+        h('div', { style: { color: '#8a93a6', marginBottom: '10px' } }, '可以存多个声纹（不同状态、不同人）；说话时比对，标“本人”的算你。'),
         h('div', { style: { padding: '10px 12px', borderRadius: '8px', background: 'rgba(160,130,255,0.10)', border: '1px solid rgba(160,130,255,0.25)', marginBottom: '8px' } }, [
           h('div', { style: { color: '#b9a8ff', fontSize: '12px', marginBottom: '4px' } }, '录音时请朗读下面这句：'),
           h('div', { style: { fontSize: '13px' } }, VOICEPRINT_PROMPT),
@@ -577,14 +577,14 @@ window.__ModuleLoader__.load({
         h('div', { style: { display: 'flex', gap: '8px', alignItems: 'center', padding: '12px 0 6px', flexWrap: 'wrap' } }, [
           h('input', {
             type: 'text',
-            placeholder: '名称，如：亮亮-正常',
+            placeholder: '名称，如：我-正常',
             value: name,
             onInput: (event) => setName(event.target.value),
             style: inputStyle,
           }),
           h('label', { style: { display: 'flex', alignItems: 'center', gap: '4px', color: '#c7cfdd' } }, [
             h('input', { type: 'checkbox', checked: owner, onChange: (event) => setOwner(event.target.checked) }),
-            '这是我（亮亮）',
+            '这是我本人',
           ]),
           h('button', {
             type: 'button',
@@ -610,7 +610,7 @@ window.__ModuleLoader__.load({
             }, '删除'),
           ])),
         h('div', { style: { color: '#8a93a6', fontSize: '12px', marginTop: '12px' } },
-          '说话时与所有声纹比对：命中的那条标记为“本人”就算亮亮，否则算其他人。'),
+          '说话时与所有声纹比对：命中的那条标记为“本人”就算你，否则算其他人。'),
       ])
     }
 
