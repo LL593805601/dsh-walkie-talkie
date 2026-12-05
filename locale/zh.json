@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "对讲机听写",
+    "description": "按住空格说话，松开即发；也可以切到回车确认模式。",
+    "detail": "docs/DETAIL.md"
+  }
+}
