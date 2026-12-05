@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Walkie-talkie dictation",
+    "description": "Hold Space to dictate; release to send, or confirm with Enter.",
+    "detail": "docs/DETAIL.md"
+  }
+}
