@@ -1,0 +1,50 @@
+{
+  "name": "dsh-walkie-talkie",
+  "version": "0.1.0",
+  "description": "Push-to-talk dictation for DeepSeek Harness: hold Space to record, release to send, or confirm with Enter.",
+  "type": "module",
+  "author": "亮亮和金玲",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LL593805601/dsh-walkie-talkie.git"
+  },
+  "homepage": "https://github.com/LL593805601/dsh-walkie-talkie#readme",
+  "bugs": {
+    "url": "https://github.com/LL593805601/dsh-walkie-talkie/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "voice",
+    "dictation",
+    "push-to-talk"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
